@@ -9,23 +9,23 @@
 // @grant        GM_setValue
 // @grant        GM_registerMenuCommand
 // @connect      raw.githubusercontent.com
-// @updateURL    https://raw.githubusercontent.com/<USERNAME>/<REPO>/main/master_loader.user.js
-// @downloadURL  https://raw.githubusercontent.com/<USERNAME>/<REPO>/main/master_loader.user.js
+// @updateURL    https://raw.githubusercontent.com/thilinamarasinghe/my-office-scripts/main/master_loader.user.js
+// @downloadURL  https://raw.githubusercontent.com/thilinamarasinghe/my-office-scripts/main/master_loader.user.js
 // ==/UserScript==
 
 (function () {
     'use strict';
 
     // ⚠️ ඔයාගේ GitHub Username සහ Repo නම මෙතනට දාන්න (අගට / එක තියෙන්න ඕන)
-    const GITHUB_RAW_BASE = 'https://raw.githubusercontent.com/<USERNAME>/<REPO>/main/';
+    const GITHUB_RAW_BASE = 'https://raw.githubusercontent.com/thilinamarasinghe/my-office-scripts/main/';
 
     // PC_ID එක හදාගන්න / වෙනස් කරන්න Tampermonkey menu එකේ option එකක්
     GM_registerMenuCommand('Set PC ID (boss / staff_01)', () => {
         const current = GM_getValue('pc_id', 'default');
-        const next = prompt('මේ PC එකේ ID එක දාන්න (උදා: boss, staff_01, default):', current);
+        const next = prompt('Please Config this PC ID:', current);
         if (next !== null && next.trim() !== '') {
             GM_setValue('pc_id', next.trim());
-            alert('PC ID saved as: ' + next.trim() + '. Page එක refresh කරන්න.');
+            alert('PC ID saved as: ' + next.trim() + '. Please refresh Page ');
         }
     });
 
