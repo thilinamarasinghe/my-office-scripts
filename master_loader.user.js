@@ -43,7 +43,9 @@
             }
             try {
                 const config = JSON.parse(res.responseText);
-                const scripts = (config.pc_rules && (config.pc_rules[pcId] || config.pc_rules.default)) || [];
+                const scripts = (config.pc_rules && Object.prototype.hasOwnProperty.call(config.pc_rules, pcId))
+    ? config.pc_rules[pcId]
+    : [];
                 console.log(`[MasterLoader] PC: ${pcId} | Scripts to load:`, scripts);
 
                 // 2. ඒ PC එකට අදාළ හැම script එකක්ම load කරලා run කරනවා
