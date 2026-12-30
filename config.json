@@ -9,7 +9,7 @@
       "invoice_helper.js"
     ],
     "default": [
-      "common_tool.js"
+      "Customer_Payment_Days_Analyzer.user.js"
     ]
   }
 }
