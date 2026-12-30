@@ -1,0 +1,15 @@
+{
+  "pc_rules": {
+    "boss": [
+      "common_tool.js",
+      "boss_dashboard.js"
+    ],
+    "staff_01": [
+      "common_tool.js",
+      "invoice_helper.js"
+    ],
+    "default": [
+      "common_tool.js"
+    ]
+  }
+}
