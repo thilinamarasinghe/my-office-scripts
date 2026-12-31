@@ -1,10 +1,18 @@
 {
   "pc_rules": {
-    "boss": [
-      "common_tool.js",
+    "thila": [
+      "Customer_Payment_Days_Analyzer.user.js",
       "boss_dashboard.js"
     ],
-    "staff_01": [
+    "boss": [
+      "common_tool.js",
+      "invoice_helper.js"
+    ],
+    "rasika_8454": [
+      "common_tool.js",
+      "invoice_helper.js"
+    ],
+    "malinda_1548": [
       "common_tool.js",
       "invoice_helper.js"
     ],
