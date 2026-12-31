@@ -13,7 +13,7 @@
       "invoice_helper.js"
     ],
     "malinda_1548": [
-      "common_tool.js",
+      "Customer_Payment_Days_Analyzer.user.js",
       "invoice_helper.js"
     ],
     "default": [
